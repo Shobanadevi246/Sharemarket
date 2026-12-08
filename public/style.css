@@ -37,8 +37,8 @@ nav a:not(.btn):hover{color:var(--gold-light)}
 .btn.danger{background:transparent;border-color:#a9504c;color:#ff9a92}
 
 /* Home */
-.hero{width:min(2170px,100%);margin:0 auto;background:#08090d;overflow:hidden}
-.hero img{width:100%;height:clamp(300px,48vw,560px);object-fit:cover;object-position:center 47%}
+.hero{width:min(1170px,100%);margin:0 auto;background:#08090d;overflow:hidden}
+.hero img{width:100%;height:auto}
 .intro{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;padding-block:58px 52px;border-bottom:1px solid var(--line)}
 .intro-copy{max-width:680px}
 .intro h1{margin-top:10px;max-width:14ch}
