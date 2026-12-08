@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gold Doctor Tamil
 
 A Tamil trading education portal built with HTML, CSS, JavaScript, Node.js, and PostgreSQL. Users submit an access request, and an admin approves it before the videos become available.
@@ -57,3 +58,6 @@ npm start
 ```
 
 Set the `PORT` environment variable to use a different port.
+=======
+# Sharemarket
+>>>>>>> f170fb610a1395f2335b8b4263a662786a0ff09f
