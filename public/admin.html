@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin dashboard | Gold Doctor Tamil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">Gold <span>Doctor Tamil</span></a><nav><a href="/">Home</a><button class="btn ghost small" id="logout">Log out</button></nav></div></header>
+<main class="wrap">
+<h1 style="margin-top:28px">Admin dashboard</h1>
+<div class="stats">
+  <div><b id="s-pending">0</b>Waiting for approval</div>
+  <div><b id="s-approved">0</b>Approved users</div>
+  <div><b id="s-rejected">0</b>Rejected or blocked</div>
+  <div><b id="s-videos">0</b>Videos</div>
+</div>
+<div class="tabs">
+  <button class="btn small" data-tab="users">Users</button>
+  <button class="btn small ghost" data-tab="logins">Login history</button>
+  <button class="btn small ghost" data-tab="videos">Manage videos</button>
+</div>
+<div class="msg" id="msg" role="status"></div>
+<div id="tab-users">
+  <div class="toolbar"><input id="search" type="search" placeholder="Search name, mobile or email" aria-label="Search users"><button class="btn ghost small" id="csv">Download CSV</button></div>
+  <div class="table"><table><thead><tr><th>Name</th><th>Mobile and email</th><th>Status</th><th>First login</th><th>Last login</th><th>Logins</th><th>Action</th></tr></thead><tbody id="users"></tbody></table></div>
+</div>
+<div id="tab-logins" hidden>
+  <div class="table"><table><thead><tr><th>Time</th><th>Name</th><th>Mobile</th><th>Email</th><th>Status</th></tr></thead><tbody id="logins"></tbody></table></div>
+</div>
+<div id="tab-videos" hidden>
+  <p style="margin-bottom:14px">Load from your Drive folder (sorted 1, 2, 3 by file name), or paste each video's Drive link in order and save.</p>
+  <div class="toolbar"><button class="btn small" id="sync">Load from Drive folder</button><button class="btn ghost small" id="add">Add video</button></div>
+  <div id="rows"></div>
+  <button class="btn" id="save" style="margin-top:10px">Save videos</button>
+</div>
+</main>
+<script src="/js/admin.js"></script>
+</body>
+</html>

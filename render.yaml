@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: gold-doctor-tamil
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: SESSION_SECRET
+        generateValue: true
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: USER_USERNAME
+        sync: false
+      - key: USER_PASSWORD
+        sync: false
+      - key: DRIVE_FOLDER_ID
+        value: 1WBnkXZ60CJCZmCTUNrklbQ6PGw_rY3o0

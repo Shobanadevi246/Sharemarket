@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>User login | Gold Doctor Tamil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Mukta+Malar:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="/">Gold <span>Doctor Tamil</span></a><nav><a href="/">Home</a></nav></div></header>
+<main class="auth">
+<form class="card" id="form">
+  <h2>User login</h2>
+  <p>First time? Your request goes to the admin for approval.</p>
+  <label>Username<input name="username" type="email" autocomplete="username" required></label>
+  <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+  <label>Your name<input name="name" autocomplete="name" minlength="2" maxlength="60" required></label>
+  <label>Mobile number<input name="mobile" type="tel" autocomplete="tel" inputmode="numeric" placeholder="10 digit number" required></label>
+  <label>Your email ID<input name="email" type="email" autocomplete="email" maxlength="120" required></label>
+  <button class="btn">Log in</button>
+  <div class="msg" id="msg" role="alert"></div>
+</form>
+<div class="card" id="waiting" hidden>
+  <h2 id="wait-title">Waiting for approval</h2>
+  <p id="wait-text"></p>
+  <button class="btn ghost" id="back">Log out</button>
+</div>
+</main>
+<script src="/js/login.js"></script>
+</body>
+</html>
